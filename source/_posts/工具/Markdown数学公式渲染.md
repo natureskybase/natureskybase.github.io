@@ -2,7 +2,7 @@
 title: Markdown数学公式渲染：MathJax与KaTeX
 date: 2026-03-08 12:00:00
 tags: [Markdown, Hexo, KaTeX, MathJax]
-categorie: 工具
+categories: 工具
 description: |
   介绍为什么Markdown需要数学公式渲染器，对比MathJax与KaTeX的特点，并说明如何在Hexo中配置KaTeX渲染器。
 ---
